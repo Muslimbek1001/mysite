@@ -1,0 +1,15 @@
+# Local Netlify folder
+.netlify
+
+# Maxfiy sozlamalar (kalitlar, parollar)
+.env
+.env.*
+
+# macOS keraksiz fayllari
+.DS_Store
+
+# Keyinchalik paydo bo'lishi mumkin bo'lgan keraksiz fayllar
+node_modules/
+*.log
+.vscode/
+.idea/
