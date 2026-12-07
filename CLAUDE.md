@@ -25,3 +25,4 @@
 - Matn oʻzgarsa, uchala tilda (UZ, RU, EN) ham yangila.
 - Maʼlumotni oʻzingdan oʻylab topma: faqat saytda bor yoki men aytgan narsa.
 - Parol, kalit yoki token hech qachon yozilmaydi.
+- Commit izohi oʻzbekcha va tushunarli boʻlsin: sarlavhada nima va nima uchun oʻzgargani oddiy soʻzlar bilan yoziladi ("rasm almashdi" yoki "Revert ..." kabi qisqa, nomaʼlum nomlar emas). Kerak boʻlsa, ostida 1–2 qator izoh: qaysi fayl va nima maqsadda. Bir necha kundan keyin oʻqiganda ham tushunarli boʻlsin.
