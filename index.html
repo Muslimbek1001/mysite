@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gʻulomnazirov Muslimbek — Data analitik</title>
 <meta name="description" content="Gʻulomnazirov Muslimbek: data analitik, investitsiya mutaxassisi va metodolog.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#2a1611">
+<!-- Havola kartasi (Telegram, Facebook, X va boshqalar) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gʻulomnazirov Muslimbek">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://muslimbek1001.github.io/mysite/">
+<meta property="og:title" content="Gʻulomnazirov Muslimbek — Data analitik">
+<meta property="og:description" content="Gʻulomnazirov Muslimbek: data analitik, investitsiya mutaxassisi va metodolog.">
+<meta property="og:image" content="https://muslimbek1001.github.io/mysite/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gʻulomnazirov Muslimbek — Data analitik va metodolog">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -18,9 +33,13 @@
   <div class="wrap nav-in">
     <a class="brand" href="#top" data-i18n="brand">Gʻulomnazirov</a>
     <nav>
-      <a href="#xizmatlar" data-i18n="nav.services">Xizmatlar</a>
-      <a href="#loyihalar" data-i18n="nav.projects">Loyihalarim</a>
-      <a href="#aloqa" data-i18n="nav.contact">Aloqa</a>
+      <div class="nav-links">
+        <a href="#xizmatlar" data-i18n="nav.services">Xizmatlar</a>
+        <a href="#loyihalar" data-i18n="nav.projects">Loyihalarim</a>
+        <a href="#fikrlar" data-i18n="nav.reviews">Fikrlar</a>
+        <a href="#savollar" data-i18n="nav.faq">Savol-javob</a>
+        <a href="#aloqa" data-i18n="nav.contact">Aloqa</a>
+      </div>
       <div class="lang" role="group" aria-label="Til" data-i18n-aria="lang.label">
         <button type="button" data-lang="uz" aria-pressed="true">UZ</button>
         <button type="button" data-lang="ru" aria-pressed="false">RU</button>
@@ -109,23 +128,74 @@
       <h2 data-i18n="proj.title">Loyihalarim</h2>
       <div class="grid">
         <article class="pcard">
+          <div class="pcard-img"><span data-i18n="p.img">[rasm]</span></div>
           <span class="pcard-tag" data-i18n="p1.tag">Dashboard</span>
           <h3 data-i18n="p1.title">Investitsiyalar monitoringi dashboardi</h3>
           <p data-i18n="p1.text">Hududlar kesimida investitsiyalar oʻzlashtirilishini kuzatuvchi interaktiv Power BI paneli.</p>
           <ul class="tags"><li>Power BI</li><li>SQL</li></ul>
         </article>
         <article class="pcard">
+          <div class="pcard-img"><span data-i18n="p.img">[rasm]</span></div>
           <span class="pcard-tag" data-i18n="p2.tag">Avtomatlashtirish</span>
           <h3 data-i18n="p2.title">Hisobotlarni avtomatik yigʻish</h3>
           <p data-i18n="p2.text">Excel fayllaridan maʼlumotlarni yigʻib, tekshirib, yagona bazaga yuklaydigan Python skripti.</p>
           <ul class="tags"><li>Python</li><li>Pandas</li></ul>
         </article>
         <article class="pcard">
+          <div class="pcard-img"><span data-i18n="p.img">[rasm]</span></div>
           <span class="pcard-tag" data-i18n="p3.tag">Tahlil</span>
           <h3 data-i18n="p3.title">Statistik koʻrsatkichlar tahlili</h3>
           <p data-i18n="p3.text">Asosiy makroiqtisodiy koʻrsatkichlar dinamikasi boʻyicha tahliliy hisobot va vizualizatsiyalar.</p>
           <ul class="tags"><li data-i18n="tag.stats">Statistika</li><li data-i18n="tag.viz">Vizualizatsiya</li></ul>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIKRLAR: [qavs]dagi matnlarni script.js tarjimalarida almashtiring -->
+  <section class="reviews" id="fikrlar">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="rev.eyebrow">Fikrlar</p>
+      <h2 data-i18n="rev.title">Men haqimda fikrlar</h2>
+      <div class="grid">
+        <figure class="rcard">
+          <blockquote data-i18n="r.text">[Fikr matni]</blockquote>
+          <figcaption><b data-i18n="r.name">[Ism Familiya]</b><span data-i18n="r.role">[Lavozim, tashkilot]</span></figcaption>
+        </figure>
+        <figure class="rcard">
+          <blockquote data-i18n="r.text">[Fikr matni]</blockquote>
+          <figcaption><b data-i18n="r.name">[Ism Familiya]</b><span data-i18n="r.role">[Lavozim, tashkilot]</span></figcaption>
+        </figure>
+        <figure class="rcard">
+          <blockquote data-i18n="r.text">[Fikr matni]</blockquote>
+          <figcaption><b data-i18n="r.name">[Ism Familiya]</b><span data-i18n="r.role">[Lavozim, tashkilot]</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAVOL-JAVOB -->
+  <section class="faq" id="savollar">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="faq.eyebrow">Savol-javob</p>
+      <h2 data-i18n="faq.title">Koʻp beriladigan savollar</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary data-i18n="q1.q">Qanday xizmatlar koʻrsatasiz?</summary>
+          <p data-i18n="q1.a">Uchta yoʻnalishda ishlayman: ish jarayonlarini avtomatlashtiruvchi dasturlar, maʼlumotlar tahlili va statistik hisobotlar monitoringi.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2.q">Qaysi vositalarda ishlaysiz?</summary>
+          <p data-i18n="q2.a">Asosan Python, SQL, Power BI va Excel bilan ishlayman.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3.q">Qanday bogʻlanish mumkin?</summary>
+          <p data-i18n="q3.a">Qoʻngʻiroq qiling yoki Telegramda yozing: kontaktlar pastdagi Aloqa boʻlimida.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q4.q">Ish narxi va muddati qancha?</summary>
+          <p data-i18n="q4.a">[Javob matni]</p>
+        </details>
       </div>
     </div>
   </section>

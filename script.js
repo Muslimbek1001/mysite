@@ -56,6 +56,24 @@ const I18N = {
     'contact.eyebrow': 'Aloqa',
     'contact.title': 'Birgalikda ishlaymizmi?',
     'contact.note': 'Savolingiz bormi — yozing, javob beraman.',
+    'nav.reviews': 'Fikrlar',
+    'nav.faq': 'Savol-javob',
+    'p.img': '[rasm]',
+    'rev.eyebrow': 'Fikrlar',
+    'rev.title': 'Men haqimda fikrlar',
+    'r.text': '[Fikr matni]',
+    'r.name': '[Ism Familiya]',
+    'r.role': '[Lavozim, tashkilot]',
+    'faq.eyebrow': 'Savol-javob',
+    'faq.title': 'Koʻp beriladigan savollar',
+    'q1.q': 'Qanday xizmatlar koʻrsatasiz?',
+    'q1.a': 'Uchta yoʻnalishda ishlayman: ish jarayonlarini avtomatlashtiruvchi dasturlar, maʼlumotlar tahlili va statistik hisobotlar monitoringi.',
+    'q2.q': 'Qaysi vositalarda ishlaysiz?',
+    'q2.a': 'Asosan Python, SQL, Power BI va Excel bilan ishlayman.',
+    'q3.q': 'Qanday bogʻlanish mumkin?',
+    'q3.a': 'Qoʻngʻiroq qiling yoki Telegramda yozing: kontaktlar pastdagi Aloqa boʻlimida.',
+    'q4.q': 'Ish narxi va muddati qancha?',
+    'q4.a': '[Javob matni]',
   },
   ru: {
     'meta.title': 'Гуломназиров Муслимбек — дата-аналитик',
@@ -102,6 +120,24 @@ const I18N = {
     'contact.eyebrow': 'Контакты',
     'contact.title': 'Поработаем вместе?',
     'contact.note': 'Есть вопрос? Напишите — я отвечу.',
+    'nav.reviews': 'Отзывы',
+    'nav.faq': 'Вопросы',
+    'p.img': '[фото]',
+    'rev.eyebrow': 'Отзывы',
+    'rev.title': 'Отзывы обо мне',
+    'r.text': '[Текст отзыва]',
+    'r.name': '[Имя Фамилия]',
+    'r.role': '[Должность, организация]',
+    'faq.eyebrow': 'Вопросы и ответы',
+    'faq.title': 'Частые вопросы',
+    'q1.q': 'Какие услуги вы оказываете?',
+    'q1.a': 'Работаю в трёх направлениях: программы для автоматизации рабочих процессов, анализ данных и мониторинг статистической отчётности.',
+    'q2.q': 'С какими инструментами вы работаете?',
+    'q2.a': 'В основном с Python, SQL, Power BI и Excel.',
+    'q3.q': 'Как с вами связаться?',
+    'q3.a': 'Позвоните или напишите в Telegram: контакты в разделе «Контакты» ниже.',
+    'q4.q': 'Сколько стоит работа и какие сроки?',
+    'q4.a': '[Текст ответа]',
   },
   en: {
     'meta.title': 'Muslimbek Gulomnazirov — Data Analyst',
@@ -148,6 +184,24 @@ const I18N = {
     'contact.eyebrow': 'Contact',
     'contact.title': 'Shall we work together?',
     'contact.note': 'Have a question? Write to me and I’ll reply.',
+    'nav.reviews': 'Reviews',
+    'nav.faq': 'FAQ',
+    'p.img': '[image]',
+    'rev.eyebrow': 'Reviews',
+    'rev.title': 'What people say about me',
+    'r.text': '[Review text]',
+    'r.name': '[Full name]',
+    'r.role': '[Position, organisation]',
+    'faq.eyebrow': 'FAQ',
+    'faq.title': 'Frequently asked questions',
+    'q1.q': 'What services do you offer?',
+    'q1.a': 'I work in three areas: workflow automation tools, data analysis and statistical reporting monitoring.',
+    'q2.q': 'Which tools do you use?',
+    'q2.a': 'Mainly Python, SQL, Power BI and Excel.',
+    'q3.q': 'How can I contact you?',
+    'q3.a': 'Call me or message me on Telegram: the details are in the Contact section below.',
+    'q4.q': 'What are your rates and timelines?',
+    'q4.a': '[Answer text]',
   },
 };
 
@@ -202,5 +256,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  // Scroll qilganda boʻlimlar yumshoq paydo boʻladi (bir marta)
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!calm && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('main .eyebrow, main h2, .service, .grid, .faq-list, .contact .btns, .note')
+      .forEach((el) => { el.classList.add('reveal'); io.observe(el); });
   }
 });

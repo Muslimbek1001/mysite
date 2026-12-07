@@ -11,7 +11,7 @@
 - Qorongʻi mavzu bor (`data-theme=dark`): har yangi rang ikkala mavzuda ham ishlasin.
 - Shriftlar: sarlavhalar Source Serif 4, matn Inter. Ranglarni `:root` oʻzgaruvchilaridan ol.
 - Ohang: qisqa, samimiy, ishonchli; oshirib yubormasdan, aniq foyda haqida.
-- Oddiylik: koʻp boʻsh joy, oddiy SVG ikonkalar, ortiqcha bezak va animatsiyasiz.
+- Oddiylik: koʻp boʻsh joy, oddiy SVG ikonkalar, ortiqcha bezaksiz; animatsiya faqat yengil va tez (scroll’da paydo boʻlish, hover, akkordeon, hero sarlavhasi).
 
 ## Texnik chegaralar
 - Tuzilma: index.html, styles.css, script.js (tillar), theme.js (mavzu), assets/ (rasmlar). Yangi fayl qoʻshma.

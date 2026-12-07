@@ -3,6 +3,8 @@
 body{transition:background-color .25s,color .25s}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
+[id]{scroll-margin-top:72px}
+.reviews,.faq,.contact{scroll-margin-top:100px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
@@ -28,6 +30,7 @@ h3{font-size:clamp(21px,2.6vw,26px);line-height:1.2}
 .lang button:hover{color:var(--accent)}
 .lang button[aria-pressed=true]{background:var(--accent);color:var(--accentInk)}
 .lang button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,3vw,32px)}
 .nav nav a{color:var(--mute);text-decoration:none;font-size:15px;font-weight:500}
 .nav nav a:hover{color:var(--accent)}
 
@@ -36,7 +39,7 @@ h3{font-size:clamp(21px,2.6vw,26px);line-height:1.2}
 .hero-in{display:grid;grid-template-columns:1.3fr .8fr;gap:clamp(32px,6vw,80px);align-items:center}
 .hero-badge{display:flex;align-items:center;gap:10px;margin:0 0 22px;font-size:15px;color:var(--h-mute)}
 .hero-badge .dot{width:9px;height:9px;border-radius:50%;background:#f0a63a;box-shadow:0 0 0 4px rgba(240,166,58,.18)}
-.hero h1{font:500 clamp(42px,6.6vw,76px)/1.08 Inter,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 24px;text-wrap:balance;color:var(--h-ink)}
+.hero h1{font:500 clamp(42px,6.6vw,76px)/1.08 Inter,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 24px;text-wrap:balance;color:var(--h-ink);animation:fadeUp .5s ease-out both}
 .lead{margin:0 0 36px;font-size:clamp(17px,2vw,20px);line-height:1.6;color:var(--h-mute);max-width:52ch}
 .lead b{color:var(--h-ink);font-weight:600}
 .hero-btn{display:inline-flex;align-items:center;gap:18px;padding:10px 10px 10px 28px;border-radius:999px;background:var(--h-accent);color:#fff;font:600 18px/1 Inter,system-ui,sans-serif;text-decoration:none;transition:transform .15s,background-color .15s}
@@ -89,6 +92,31 @@ h3{font-size:clamp(21px,2.6vw,26px);line-height:1.2}
 .pcard h3{font-size:clamp(20px,2.2vw,23px);margin-bottom:10px}
 .pcard p{margin:0 0 20px;color:var(--mute);font-size:16px;flex:1}
 
+.pcard-img{display:grid;place-items:center;aspect-ratio:16/10;margin:calc(-1*clamp(22px,3vw,30px)) calc(-1*clamp(22px,3vw,30px)) 22px;border-radius:19px 19px 0 0;background:var(--badge);color:var(--soft);font-size:14px;font-weight:500;overflow:hidden}
+.pcard-img img{width:100%;height:100%;object-fit:cover}
+
+/* REVIEWS */
+.reviews{padding:0 0 clamp(64px,10vw,112px)}
+.rcard{display:flex;flex-direction:column;margin:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,30px);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.rcard:hover{transform:translateY(-3px);box-shadow:0 28px 60px -30px rgba(70,45,25,.32)}
+.rcard blockquote{margin:0 0 20px;flex:1;font:600 clamp(18px,2vw,20px)/1.45 "Source Serif 4",Georgia,serif;color:var(--ink)}
+.rcard blockquote::before{content:"\201C";display:block;font-size:44px;line-height:.8;color:var(--accent)}
+.rcard figcaption{display:flex;flex-direction:column;gap:2px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.rcard figcaption span{color:var(--mute);font-size:14px}
+
+/* FAQ */
+.faq{padding:0 0 clamp(64px,10vw,112px)}
+.faq-list{max-width:760px;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;list-style:none;font:600 clamp(18px,2vw,20px)/1.35 "Source Serif 4",Georgia,serif;color:var(--ink)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--badge);color:var(--accent);font:500 20px/1 Inter,system-ui,sans-serif}
+.faq-item[open] summary::after{content:"\2212"}
+.faq-item summary:hover{color:var(--accent)}
+.faq-item summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.faq-item p{margin:0 0 22px;color:var(--mute);max-width:62ch}
+.faq-item[open] p{animation:fadeUp .2s ease-out}
+
 /* CONTACT */
 .contact{padding:0 0 clamp(64px,10vw,112px)}
 .contact-in{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(28px,6vw,64px);box-shadow:var(--shadow);text-align:center}
@@ -99,7 +127,20 @@ h3{font-size:clamp(21px,2.6vw,26px);line-height:1.2}
 
 .foot{padding:28px 0 40px;color:var(--soft);font-size:14px;text-align:center}
 
+/* YENGIL ANIMATSIYA */
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .45s ease-out,transform .45s ease-out}
+.reveal.is-in{opacity:1;transform:none}
+
 @media(max-width:860px){
+  .nav-in{flex-wrap:wrap;height:auto;column-gap:10px;padding-top:10px}
+  .nav nav{display:contents}
+  .brand{font-size:18px;flex:1}
+  .nav-links{order:2;width:100%;gap:20px;overflow-x:auto;padding:10px 0 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav nav a{flex:none;font-size:15px}
+  [id]{scroll-margin-top:112px}
+  .reviews,.faq,.contact{scroll-margin-top:124px}
   .hero-in{grid-template-columns:1fr}
   .hero-photo{max-width:360px;order:-1}
   .hero{margin:0}
@@ -108,11 +149,17 @@ h3{font-size:clamp(21px,2.6vw,26px);line-height:1.2}
   .service-num{display:none}
 }
 @media(max-width:560px){
-  .nav nav a{display:none}
-  .nav nav{gap:10px}
-  .brand{font-size:18px}
+  .hero{padding:32px 0 48px}
+  .hero-in{gap:28px}
+  .hero-photo{max-width:220px;border-radius:22px}
+  .hero h1{font-size:36px;margin-bottom:18px}
+  .lead{margin-bottom:28px}
+  .projects{padding:56px 0}
+  .reviews,.faq{padding-bottom:56px}
+  .contact{padding-bottom:56px}
+  .faq-item summary{font-size:18px;padding:18px 0}
   .contact-in .btns{flex-direction:column}
   .contact-in .btn{font-size:16px;padding:12px 14px}
   .btn span{white-space:normal;overflow-wrap:anywhere;text-align:center}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.pcard,.hero-btn{transition:none}.btn:hover,.pcard:hover,.hero-btn:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.pcard,.rcard,.hero-btn{transition:none}.btn:hover,.pcard:hover,.rcard:hover,.hero-btn:hover{transform:none}.hero h1,.faq-item[open] p{animation:none}.reveal{opacity:1;transform:none;transition:none}}
